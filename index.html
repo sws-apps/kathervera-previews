@@ -10,35 +10,40 @@
     :root { color-scheme: light; font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: #efeae0; color: #111820; }
     * { box-sizing: border-box; }
     body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 32px; background-image: linear-gradient(90deg, rgba(17,24,32,.05) 1px, transparent 1px); background-size: 110px 100%; }
-    main { width: min(920px, 100%); }
+    main { width: min(1100px, 100%); }
     p { color: #59616a; line-height: 1.65; }
     .eyebrow { color: #ff5a36; font: 600 .72rem/1.2 ui-monospace, monospace; letter-spacing: .15em; text-transform: uppercase; }
     h1 { max-width: 700px; margin: 14px 0 12px; font-size: clamp(2.5rem, 7vw, 5.5rem); line-height: .92; letter-spacing: -.065em; }
     .intro { max-width: 650px; font-size: 1.05rem; }
-    .options { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 42px; }
+    .options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 42px; }
     a { min-height: 240px; display: flex; flex-direction: column; justify-content: space-between; padding: 28px; border: 1px solid rgba(17,24,32,.18); border-radius: 22px; color: inherit; text-decoration: none; background: rgba(255,255,255,.55); transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
     a:hover, a:focus-visible { transform: translateY(-6px); border-color: #ff5a36; box-shadow: 0 30px 60px -42px rgba(17,24,32,.7); outline: none; }
     a span { color: #ff5a36; font: 600 .72rem/1.2 ui-monospace, monospace; letter-spacing: .12em; text-transform: uppercase; }
     a strong { font-size: clamp(1.65rem, 4vw, 2.6rem); line-height: 1; letter-spacing: -.045em; }
     a small { color: #59616a; font-size: .88rem; }
-    @media (max-width: 680px) { body { padding: 22px; } .options { grid-template-columns: 1fr; } a { min-height: 190px; } }
+    @media (max-width: 900px) { body { padding: 22px; } .options { grid-template-columns: 1fr; } a { min-height: 190px; } }
   </style>
 </head>
 <body>
   <main>
     <div class="eyebrow">Feedback review links · August 2026</div>
     <h1>Choose a portfolio direction.</h1>
-    <p class="intro">These are feedback previews, not the live kathervera.com site. Open both versions and compare clarity, navigation, personality, and motion.</p>
+    <p class="intro">These review links preserve the portfolio&rsquo;s previous and current design directions. Compare clarity, navigation, personality, and motion across versions.</p>
     <div class="options">
-      <a href="current-3d/">
+      <a href="previous-main/">
         <span>Option 01</span>
+        <strong>Previous live site</strong>
+        <small>The dark portfolio previously published on kathervera.com →</small>
+      </a>
+      <a href="current-3d/">
+        <span>Option 02</span>
         <strong>Current 3D design</strong>
         <small>The protected baseline for comparison →</small>
       </a>
       <a href="immersive-motion/">
-        <span>Option 02</span>
+        <span>Option 03</span>
         <strong>Immersive motion</strong>
-        <small>The new 3D and motion direction →</small>
+        <small>The current 3D and motion direction →</small>
       </a>
     </div>
   </main>
